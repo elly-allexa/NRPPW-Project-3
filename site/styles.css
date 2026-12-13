@@ -1,0 +1,31 @@
+/* the page may scroll on a small display, but the game itself never changes size as requested in the task */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #17191d;
+  color: #eee;
+  font-family: Helvetica, Verdana, sans-serif;
+}
+
+main {
+  width: max-content;
+  margin: 0 auto;
+}
+
+/* content-box keeps the drawing area 960 × 640 + the required border */
+canvas {
+  display: block;
+  box-sizing: content-box;
+  width: 960px;
+  height: 640px;
+  background: #000;
+  border: 5px solid #fff;
+}
+
+p {
+  font-size: 14px;
+}

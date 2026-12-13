@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Breakout Game — NRPPW Project 3</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main>
+      <canvas
+        id="game"
+        width="960"
+        height="640"
+        aria-label="Breakout. Press Space to start; move with left and right arrows."
+      >
+        This game requires a browser supporting HTML5 Canvas.
+      </canvas>
+      <p>Move: ← / → or A / D. Start or restart: SPACE.</p>
+    </main>
+    <!-- Native ES modules separate configuration, physics and orchestration -->
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "nrppw-project-3-breakout-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check site/js/main.js",
+    "dev": "node scripts/serve.mjs"
+  }
+}
